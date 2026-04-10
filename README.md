@@ -1,3 +1,7 @@
+[![CI](https://github.com/divinedev111/autopilot/actions/workflows/ci.yml/badge.svg)](https://github.com/divinedev111/autopilot/actions)
+[![Go Report Card](https://goreportcard.com/badge/github.com/divinedev111/autopilot)](https://goreportcard.com/report/github.com/divinedev111/autopilot)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 # autopilot
 
 **Your AI runs your digital life while you sleep.**
