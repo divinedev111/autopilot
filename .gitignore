@@ -1,0 +1,9 @@
+autopilot
+*.db
+*.sqlite
+.env
+config.yaml
+data/
+.DS_Store
+.idea/
+.vscode/

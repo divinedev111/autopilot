@@ -1,0 +1,50 @@
+# Autopilot Configuration
+# Copy to ~/.autopilot/config.yaml
+
+# Claude API key (or set ANTHROPIC_API_KEY env var)
+anthropic_key: ""
+
+# Model to use
+model: "claude-sonnet-4-20250514"
+
+# Data directory for memory and state
+data_dir: "~/.autopilot/data"
+
+# Discord notifications
+discord:
+  enabled: false
+  webhook_url: ""
+
+# Telegram bot (for two-way communication)
+telegram:
+  enabled: false
+  bot_token: ""
+  chat_id: ""
+
+# Schedule (cron expressions)
+schedule:
+  morning_briefing: "0 8 * * *"    # 8:00 AM daily
+  evening_digest: "0 20 * * *"     # 8:00 PM daily
+
+# Module configuration
+modules:
+  finance:
+    portfolio:
+      - symbol: AAPL
+        shares: 10
+        cost_basis: 150.00
+      - symbol: GOOGL
+        shares: 5
+        cost_basis: 140.00
+      - symbol: BTC-USD
+        shares: 0.5
+        cost_basis: 45000.00
+
+  jobs:
+    keywords: ["golang", "backend", "infrastructure", "distributed systems"]
+    location: "remote"
+    experience: "mid-level"
+
+  monitor:
+    # Watches are added via the agent, not config
+    default_interval: "30m"
